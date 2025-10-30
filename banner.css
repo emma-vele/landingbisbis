@@ -1,6 +1,6 @@
 .banner {
   position: relative;
-  background-image: url('../../beach.jpg');   
+  background-image: url('beach.jpg');   
   background-size: cover;     
   background-position: center;
   height: 100vh; /* Presque toute la hauteur de l'écran */
